@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>我的免费教育网站 | 数智时代的教育技术</title>
+<style>
+  :root{
+    --main:#2f6f6b;
+    --main-light:#e7f2f0;
+    --text:#23302f;
+    --gray:#6b7b7a;
+    --line:#dfe8e7;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    font-family:"Microsoft YaHei","PingFang SC","Helvetica Neue",Arial,sans-serif;
+    color:var(--text);
+    background:#f7faf9;
+    line-height:1.75;
+  }
+  header{
+    background:linear-gradient(135deg,#2f6f6b,#4b9d95);
+    color:#fff;
+    padding:56px 24px 44px;
+    text-align:center;
+  }
+  header h1{margin:0 0 10px;font-size:30px;letter-spacing:1px;}
+  header p{margin:0;opacity:.92;font-size:15px;}
+  main{max-width:880px;margin:0 auto;padding:36px 24px 60px;}
+  section{
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:12px;
+    padding:24px 26px;
+    margin-bottom:22px;
+  }
+  h2{
+    font-size:19px;
+    margin:0 0 14px;
+    padding-left:10px;
+    border-left:4px solid var(--main);
+    line-height:1.3;
+  }
+  p{margin:0 0 10px;}
+  ul{margin:0;padding-left:22px;}
+  li{margin-bottom:8px;}
+  a{color:var(--main);text-decoration:none;border-bottom:1px dashed var(--main);}
+  a:hover{color:#1d4d4a;}
+  .cards{display:flex;flex-wrap:wrap;gap:14px;margin-top:6px;}
+  .card{
+    flex:1 1 240px;
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:16px 18px;
+    background:var(--main-light);
+  }
+  .card h3{margin:0 0 6px;font-size:16px;}
+  .card p{font-size:14px;color:var(--gray);margin:0 0 8px;}
+  .tip{
+    background:#fff8e6;
+    border:1px solid #f2e0b0;
+    border-radius:10px;
+    padding:14px 18px;
+    font-size:14px;
+    color:#7a6526;
+  }
+  footer{
+    text-align:center;
+    color:var(--gray);
+    font-size:13px;
+    padding:24px 12px 40px;
+  }
+  code{
+    background:#eef3f2;
+    padding:1px 6px;
+    border-radius:4px;
+    font-size:13px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>我的免费教育网站</h1>
+  <p>数智时代的教育技术 · 一个不用写代码也能上线的教学资源站</p>
+</header>
+
+<main>
+
+  <section>
+    <h2>关于本站</h2>
+    <p>我是江西师范大学教育技术学专业的大一学生。这个网站是《教育技术新生导论》课程作业的成果，用 <strong>GitHub Pages + 知乎 + 钉钉云盘</strong> 三个免费平台搭建起来，全程没有编写后台程序。</p>
+    <p>建站的初衷很简单：教育技术不是“会用电脑”，而是<strong>会为教与学设计工具</strong>。先有一个自己的站点，把资源、作业、视频归置好，再谈更进一步的 AIGC 与智能体。</p>
+  </section>
+
+  <section>
+    <h2>学习与工具资源</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>在线中英新华字典</h3>
+        <p>识字、拼音、部首、笔顺，中英对照查询。</p>
+        <a href="https://www.xhzidian.com/english" target="_blank" rel="noopener">点此进入字典 →</a>
+      </div>
+      <div class="card">
+        <h3>AIGC 体验入口</h3>
+        <p>试着让大模型帮你出题、改作文、解释概念。</p>
+        <a href="https://www.doubao.com" target="_blank" rel="noopener">进入豆包 AIGC →</a>
+      </div>
+      <div class="card">
+        <h3>钉钉云盘资源区</h3>
+        <p>课程视频等大文件统一放在云盘，点击跳转。</p>
+        <a href="#">待替换：钉钉云盘分享链接</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>作业与测验</h2>
+    <p>本页收录《当前数字人工智能时代的幼儿中文拼音》作业与测验，供课堂使用与同学自测。</p>
+    <ul>
+      <li><strong>作业一：拼音认读与书写</strong>——声母、韵母、整体认读音节的辨认与书写练习。</li>
+      <li><strong>作业二：声调与拼读</strong>——四声标注、两拼三拼音节的拼读练习。</li>
+      <li><strong>单元测验</strong>——15 道小题，含选择、连线、拼写，附参考答案。</li>
+    </ul>
+    <p><a href="#">待替换：作业与测验页链接</a></p>
+    <p class="tip">
+      提示：AIGC 时代不是“让机器替我写”，而是“我出题、AI 帮我改题、我再判断哪道题真正符合幼儿认知”。可参考本站 AIGC 入口，用它生成一版题目后自己修订。
+    </p>
+  </section>
+
+  <section>
+    <h2>教学视频</h2>
+    <p>视频体积较大，Git 无法推送，因此放在钉钉云盘，通过链接共享：</p>
+    <p><a href="#">待替换：钉钉视频分享链接</a></p>
+  </section>
+
+  <section>
+    <h2>建站思路（三个免费平台如何配合）</h2>
+    <ul>
+      <li><strong>GitHub Pages</strong>：承载网页本体，推送到仓库即自动发布，网址形如 <code>https://用户名.github.io/项目名/</code>。</li>
+      <li><strong>钉钉云盘</strong>：存放视频、大图等大文件，网页中以超链接引用，避免仓库超限。</li>
+      <li><strong>知乎</strong>：发布介绍文章并链接本站，弥补 GitHub Pages 难以被搜索引擎收录的短板。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>关于我</h2>
+    <p>王佳玲 · 江西师范大学 教育技术学（师范）· 2026 级</p>
+    <p>关注方向：教育技术思维、数字化学习资源设计、AIGC 在基础教育中的应用。</p>
+  </section>
+
+</main>
+
+<footer>
+  © 2026 王佳玲 · 本站基于 GitHub Pages 免费部署
+</footer>
+
+</body>
+</html>
